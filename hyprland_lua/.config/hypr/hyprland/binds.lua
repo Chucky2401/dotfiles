@@ -37,8 +37,10 @@ hl.bind(mainMod .. "SPACE", hl.dsp.exec_cmd(menu))
 hl.bind(modShift .. "C", hl.dsp.exec_cmd("hyprpicker -a -f hex"))
 hl.bind(modShift .. "E", hl.dsp.exec_cmd("vicinae vicinae://launch/core/search-emojis"))
 hl.bind(modShift .. "V", hl.dsp.exec_cmd("vicinae vicinae://launch/clipboard/history"))
+hl.bind("XF86Calculator", hl.dsp.exec_cmd("kcalc"))
 
 hl.bind("Print", hl.dsp.exec_cmd("/usr/bin/flameshot gui"))
+hl.bind("SUPER + SHIFT + S", hl.dsp.exec_cmd("/usr/bin/flameshot gui"))
 hl.bind("ALT + Print", hl.dsp.exec_cmd("/usr/bin/flameshot screen"))
 
 -- Workspaces
