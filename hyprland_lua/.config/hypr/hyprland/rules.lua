@@ -16,20 +16,10 @@ hl.workspace_rule({ workspace = "9", monitor = "desc:Samsung Electric Company C2
 
 -- Windows rules
 hl.window_rule({
-	name = "Fullscreen window red border",
-	match = {
-		fullscreen_state_client = 1,
-		workspace = "w[tv1-99]",
-	},
-	border_color = "rgb(cc1d1d)",
-	border_size = 3,
-})
-
-hl.window_rule({
 	name = "One window on workspace",
 	match = {
 		float = false,
-		workspace = "w[tv1]",
+		workspace = "w[t1]",
 	},
 	border_size = 0,
 })
@@ -41,6 +31,16 @@ hl.window_rule({
 		workspace = "f[1]",
 	},
 	rounding = 0,
+})
+
+hl.window_rule({
+	name = "Fullscreen window red border",
+	match = {
+		fullscreen_state_client = 1,
+		workspace = "w[t2-99]",
+	},
+	border_color = "rgb(CC1D1D)",
+	border_size = 3,
 })
 
 --
