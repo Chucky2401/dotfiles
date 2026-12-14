@@ -10,6 +10,10 @@ zsh/.local/state
 # Pro - Do not sync, sensitive data!
 # .local/share/sh/pro_*
 
+# GNUPG
+gnupg/.gnupg/*
+!gnupg/.gnypg/gpg-agent.conf
+
 # Files for music plugins
 hyprlock/.config/hypr/info.txt
 hyprlock/.config/hypr/coverart.jpg
