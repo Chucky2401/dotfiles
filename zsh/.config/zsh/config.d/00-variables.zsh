@@ -8,9 +8,10 @@ FZF_GIT_INSTALL=0
 OMP_INSTALL=0
 
 # Get OS pretty_name
-while IFS='=' read -r name value; do
-  export OS_NAME="$value"
-done < <(head -1 /etc/os-release)
+# while IFS='=' read -r name value; do
+#   export OS_NAME="$value"
+# done < <(head -1 /etc/os-release)
+export OS_NAME="$(. /etc/os-release && echo "$NAME")"
 
 # Env variable
 if [[ ":${PATH}:" != *":${USER_LOCAL_BIN}:"* ]]; then
