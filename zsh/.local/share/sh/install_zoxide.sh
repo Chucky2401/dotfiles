@@ -1,5 +1,6 @@
 function install_zoxide() {
-  if ! [[ "$OS_NAME" =~ "Debian|Ubuntu" ]]; then
+  local RE="Debian|Ubuntu"
+  if ! [[ "$OS_NAME" =~ "$RE" ]]; then
     return
   fi
 
